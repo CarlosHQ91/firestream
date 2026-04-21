@@ -16,6 +16,13 @@ FireStream is a Chrome/Edge browser extension that injects an inline video playe
 
 ---
 
+## 📊 Language Composition
+
+- **JavaScript**: 56.7%
+- **CSS**: 43.3%
+
+---
+
 ## 📦 Installation (unpacked / developer mode)
 
 1. Clone or download this repo
